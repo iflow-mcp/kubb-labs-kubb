@@ -1,5 +1,5 @@
 {
-  "name": "@kubb/mcp",
+  "name": "@iflow-mcp/kubb-labs-mcp",
   "version": "4.21.2",
   "description": "Model Context Protocol (MCP) server for Kubb, enabling AI assistants to generate code from OpenAPI specifications.",
   "keywords": [
@@ -34,7 +34,7 @@
   "module": "./dist/index.js",
   "types": "./dist/index.d.cts",
   "bin": {
-    "kubb-mcp": "bin/kubb-mcp.cjs"
+    "iflow-mcp-kubb-labs-mcp": "bin/kubb-mcp.cjs"
   },
   "files": [
     "src",
@@ -64,8 +64,8 @@
     "typecheck": "tsc -p ./tsconfig.json --noEmit --emitDeclarationOnly false"
   },
   "dependencies": {
-    "@kubb/core": "workspace:*",
-    "@kubb/react-fabric": "catalog:",
+    "@kubb/core": "4.21.2",
+    "@kubb/react-fabric": "0.12.11",
     "@modelcontextprotocol/sdk": "^1.26.0",
     "jiti": "^2.6.1",
     "zod": "^4.3.6"
